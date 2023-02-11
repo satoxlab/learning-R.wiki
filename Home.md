@@ -1,7 +1,14 @@
 # 生命科学系R教材集
-<div align="right">北海道大学大学院農学研究院・佐藤　昌直</div>
+<div align="right">北海道大学大学院農学研究院・佐藤　昌直</div><div align="right">2023-02-11</div>
 
 * RをGoogle Colaboratoryで使う
-* 
+* Rでの描画
+* 画像を扱う
+* 文字列を扱う: DNA配列を例に
+* 統計学入門
+* 線形モデル
+* RNA-seqデータ解析: 生物学におけるカウントデータの例
+* 多変量解析
+
 
 
