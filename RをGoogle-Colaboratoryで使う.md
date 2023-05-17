@@ -7,7 +7,7 @@ Google ColaboratoryでRを使用するためには複数の方法があります
 [https://colab.research.google.com/notebook#create=true&language=r](https://colab.research.google.com/notebook#create=true&language=r)
 
 ただし、この方法だとGoogle Driveとの連携ができなくなります。
-そこで、Google Colaboratoryへのファイルのアップロード・ダウンロードを初めに解説しておきます。
+そこで、Google Colaboratoryへのファイルのアップロード・ダウンロードを初めに解説しておきます。Google Colaboratoryでは一度接続を切ると、入力ファイル・出力ファイル、Rのインストールパッケージ等の環境全てがリセットされます。つまり、解析を始める際、終了する前に必要ファイルのアップロード・ダウンロードが必要となります。
 
 ### 1. ファイルのアップロード
 **1.1 ブラウザからの方法**
@@ -45,7 +45,18 @@ system("ls -l /bin/ | grep wget", intern = TRUE)
 system("wget ダウンロードしたいファイルのURL")
 ```
 を実行します。「ダウンロードしたいファイルのURL」には
-- Dropboxの場合: 元々の共有リンクは`https://www.dropbox.com/s/xxxxxx/ファイル名?dl=0`などとなっていますが、末尾の`?dl=0`を削除して、
+- Dropboxの場合: 元々の共有リンクは`https://www.dropbox.com/s/xxxxxx/ファイル名?dl=0`などとなっていますが、末尾の`?dl=0`を削除して、'`https://www.dropbox.com/s/xxxxxx/ファイル名'にして実行することに注意です。
+- Google Driveの場合：
+
+ファイルサイズが大きなファイルの場合、アップロードが完了してもすぐに左のカラムに表示されないことがあります。その場合は更新アイコンをクリックすると表示されます。
+![google_colaboratory_refresh_directories](https://github.com/satoxlab/learning-R/assets/66337673/c60f5bb7-36ce-4f8a-a566-7802574c6abc)
+
+
+### 2. ファイルのダウンロード
+ファイルをダウンロードしたい場合は、ダウンロードしたいファイル名の右側にあるアイコンをクリックし、ダウンロードを選択します。
+![google_colaboratory_download_files_0](https://github.com/satoxlab/learning-R/assets/66337673/ceb4fac7-64c2-4ad5-ad6e-089f4f3a708b)
+![google_colaboratory_download_files_1](https://github.com/satoxlab/learning-R/assets/66337673/885a9af7-e307-45ca-8eab-dae2f5d8deef)
+サイズの大きなファイルの場合には時間がかかることがあります。
 
 
 
