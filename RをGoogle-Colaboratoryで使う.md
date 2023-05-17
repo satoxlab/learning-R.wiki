@@ -56,7 +56,8 @@ system("wget ダウンロードしたいファイルのURL")
 ファイルをダウンロードしたい場合は、ダウンロードしたいファイル名の右側にあるアイコンをクリックし、ダウンロードを選択します。
 ![google_colaboratory_download_files_0](https://github.com/satoxlab/learning-R/assets/66337673/ceb4fac7-64c2-4ad5-ad6e-089f4f3a708b)
 ![google_colaboratory_download_files_1](https://github.com/satoxlab/learning-R/assets/66337673/885a9af7-e307-45ca-8eab-dae2f5d8deef)
-サイズの大きなファイルの場合には時間がかかることがあります。
+サイズの大きなファイルの場合には時間がかかることがあります。下図のようにファイル名の隣に円弧でダウンロードの進行状況が示されます。
+![google_colaboratory_download_files_２](https://github.com/satoxlab/learning-R/assets/66337673/1933446e-8448-4c20-befe-e884b4416a95)
 
 
 
