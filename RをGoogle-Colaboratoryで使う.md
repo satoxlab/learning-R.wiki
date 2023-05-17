@@ -11,11 +11,11 @@ Google ColaboratoryでRを使用するためには複数の方法があります
 
 ### 1. ファイルのアップロード
 1.1 ブラウザからの方法
-解析に必要なファイルをブラウザで指定してアップロードするには、Google Colaboratoryを開いたウインドウの左側にファイル
-![スクリーンショット 2023-05-17 10 56 17](https://github.com/satoxlab/learning-R/assets/66337673/aa9ecf53-5291-407e-9cf3-3b66351e0a76)
+解析に必要なファイルをブラウザで指定してアップロードするには、Google Colaboratoryを開いたウインドウの左側にフォルダアイコンをまずクリックします。
+![google_colaboratory_upload_files_0](https://github.com/satoxlab/learning-R/assets/66337673/caa4fa64-ac66-4d16-972c-53d0ca42d779)
 
-![スクリーンショット 2023-05-17 10 56 41](https://github.com/satoxlab/learning-R/assets/66337673/03d215dc-f0e4-4c8e-bcd1-b2434c5b36d3)
-
+次にファイルアップロード用のアイコンをクリックすると、
+![google_colaboratory_upload_files_1](https://github.com/satoxlab/learning-R/assets/66337673/e2690df8-3c28-4a45-aa3d-d6cfd1e17b5a)
 
 
 
