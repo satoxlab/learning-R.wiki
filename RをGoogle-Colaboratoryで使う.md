@@ -10,13 +10,22 @@ Google ColaboratoryでRを使用するためには複数の方法があります
 そこで、Google Colaboratoryへのファイルのアップロード・ダウンロードを初めに解説しておきます。
 
 ### 1. ファイルのアップロード
-1.1 ブラウザからの方法
+**1.1 ブラウザからの方法**
+
 解析に必要なファイルをブラウザで指定してアップロードするには、Google Colaboratoryを開いたウインドウの左側にフォルダアイコンをまずクリックします。
 ![google_colaboratory_upload_files_0](https://github.com/satoxlab/learning-R/assets/66337673/caa4fa64-ac66-4d16-972c-53d0ca42d779)
 
-次にファイルアップロード用のアイコンをクリックすると、
+次にファイルアップロード用のアイコンをクリックすると、ファイルを選択するウインドウが開きますのでアップロードするファイルを選択してください。
 ![google_colaboratory_upload_files_1](https://github.com/satoxlab/learning-R/assets/66337673/e2690df8-3c28-4a45-aa3d-d6cfd1e17b5a)
 
+**1.2 クラウド等からのファイル取得**
+
+Google ColaboratoryはLinux OSで動いていますので、bash等が使えます。RからOS情報を取得するためには`Sys.info()`を実行すると表示されます。
+```
+Sys.info()
+
+sysname'Linux'release'5.15.107+'version'#1 SMP Sat Apr 29 09:15:28 UTC 2023'nodename'd339c7006c4f'machine'x86_64'login'unknown'user'root'effective_user'root'
+```
 
 
 
