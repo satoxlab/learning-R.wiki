@@ -1,7 +1,7 @@
 # 生命科学系R教材集
 <div align="right">北海道大学大学院農学研究院・佐藤　昌直</div><div align="right">2023-02-11</div>
 
-* [RをGoogle Colaboratoryで使う](https://github.com/satoxlab/learning-R/wiki/R%E3%82%92Google-Colaboratory%E3%81%A7%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B)
+* [RをGoogle Colaboratoryで使用する](https://github.com/satoxlab/learning-R/wiki/R%E3%82%92Google-Colaboratory%E3%81%A7%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B)
 * Rでの描画
 * 画像を扱う
 * 文字列を扱う: DNA配列を例に
