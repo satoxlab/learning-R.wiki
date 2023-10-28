@@ -2,7 +2,7 @@
 <div align="right">北海道大学大学院農学研究院・佐藤　昌直</div><div align="right">2023-02-11</div>
 
 * [RをGoogle Colaboratoryで使用する](https://github.com/satoxlab/learning-R/wiki/R%E3%82%92Google-Colaboratory%E3%81%A7%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B)
-* Rでの描画
+* [Rでの描画](https://github.com/satoxlab/learning-R/wiki/R%E3%81%A7%E3%81%AE%E6%8F%8F%E7%94%BB)
 * 画像を扱う
 * 文字列を扱う: DNA配列を例に
 * 統計学入門
