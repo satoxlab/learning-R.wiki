@@ -67,6 +67,9 @@ a <- 5
 a
 ```
 の`a`とは同じではありません。よって、関数外で定義されている`a`の中身は関数内の`a`に影響されません。
+Google Colabで確認してみましょう。
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1tUD12lh56hg7tNkMkas9PHvv4MyMmfiY?ouid=108421078996824996223&usp=drive_link)
 
 
 
