@@ -32,6 +32,8 @@ loaded via a namespace (and not attached):
 ```
 Rを終了させる前に`sessionInfo()`を実行し、ログを残しましょう。再現性のある解析を行う第一歩です。
 また、論文・レポートを書く際にもRを引用しなくてはなりません。引用文献としての記載情報も`citation`関数で得られます。
+
+
 ---
 
 
