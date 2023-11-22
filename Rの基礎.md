@@ -32,7 +32,27 @@ loaded via a namespace (and not attached):
 ```
 Rを終了させる前に`sessionInfo()`を実行し、ログを残しましょう。再現性のある解析を行う第一歩です。
 また、論文・レポートを書く際にもRを引用しなくてはなりません。引用文献としての記載情報も`citation`関数で得られます。
+```
+> citation()
+To cite R in publications use:
 
+  R Core Team (2023). _R: A Language and Environment for Statistical Computing_. R Foundation for Statistical
+  Computing, Vienna, Austria. <https://www.R-project.org/>.
+
+ LaTeX ユーザのための BibTeX エントリーは 
+
+  @Manual{,
+    title = {R: A Language and Environment for Statistical Computing},
+    author = {{R Core Team}},
+    organization = {R Foundation for Statistical Computing},
+    address = {Vienna, Austria},
+    year = {2023},
+    url = {https://www.R-project.org/},
+  }
+
+We have invested a lot of time and effort in creating R, please cite it when using it for data analysis. See also
+‘citation("pkgname")’ for citing R packages.
+```
 
 ---
 
