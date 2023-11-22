@@ -1,5 +1,38 @@
-Rでのコーディングの基礎を初めに簡単に概説しておきます。詳細については各自で勉強すること、この教材では実践しながら習得することを想定しています。
-Rの基礎についてはRクックブックのレシピを参照するのがオススメです。初学者には手元にあると良い一冊です（第一版はPDFが公開されています）。
+Rでのコーディングの基礎と研究にRを使うコツ・考え方を初めに簡単に概説しておきます。コーティングについてはあくまで基礎なので、詳細・発展については各自が勉強することを想定しています。この教材では初級者が実践しながらRの使い方を習得することを想定しています。
+Rの基礎をある程度網羅するにはRクックブックのレシピを参照することをお勧めします。初学者には手元にあると良い一冊です（第一版はPDFが公開されています）。
+
+### Rを始める前に
+#### 解析終了前に確認すること: `sessionInfo()`
+
+Rで解析したらログを取りましょう。どのように解析したかだけではなく、どのバージョンのR、パッケージを使用したかも重要な情報です。
+その情報を得るためのR関数が`sessionInfo`です。
+実行すると、以下のような出力が得られます：
+```
+> sessionInfo()
+R version 4.3.1 (2023-06-16)
+Platform: x86_64-apple-darwin21.6.0 (64-bit)
+Running under: macOS Monterey 12.2.1
+
+Matrix products: default
+BLAS:   /opt/local/Library/Frameworks/R.framework/Versions/4.3/Resources/lib/libRblas.dylib 
+LAPACK: /opt/local/Library/Frameworks/R.framework/Versions/4.3/Resources/lib/libRlapack.dylib;  LAPACK version 3.11.0
+
+locale:
+[1] ja_JP.UTF-8/ja_JP.UTF-8/ja_JP.UTF-8/C/ja_JP.UTF-8/ja_JP.UTF-8
+
+time zone: Asia/Tokyo
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.3.1
+```
+Rを終了させる前に`sessionInfo()`を実行し、ログを残しましょう。再現性のある解析を行う第一歩です。
+また、論文・レポートを書く際にもRを引用しなくてはなりません。引用文献としての記載情報も`citation`関数で得られます。
+
+
 
 ### Rコーディングの基礎・本教材でのスタイル
 #### 代入 `<-`、`=`、`<<-`
