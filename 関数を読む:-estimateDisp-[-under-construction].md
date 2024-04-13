@@ -1,3 +1,6 @@
+パッケージバージョン
+- edgeR_3.42.4
+- limma_3.56.2
 
 [ソースコード](https://github.com/satoxlab/learning-R/wiki/%E9%96%A2%E6%95%B0%E3%82%92%E8%AA%AD%E3%82%80:-estimateDisp#%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%89)の表示は`edgeR::estimateDisp.default`を実行して得た。
 
