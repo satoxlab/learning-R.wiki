@@ -1,6 +1,4 @@
 
-
-```
 #  Estimating dispersion using weighted likelihood empirical Bayes.
 
 [estimateDisp](https://rdrr.io/bioc/edgeR/man/estimateDisp.html) <- [function](https://rdrr.io/r/base/function.html)(y, [...](https://rdrr.io/r/base/dots.html))
@@ -345,4 +343,4 @@
 		[return](https://rdrr.io/r/base/function.html)(x[[](https://rdrr.io/r/base/Extract.html),j,[drop](https://rdrr.io/r/base/drop.html)=[FALSE](https://rdrr.io/r/base/logical.html)])
 	}
 }
-```
+
