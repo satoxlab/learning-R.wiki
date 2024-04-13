@@ -4,6 +4,12 @@
 
 [ソースコード](https://github.com/satoxlab/learning-R/wiki/%E9%96%A2%E6%95%B0%E3%82%92%E8%AA%AD%E3%82%80:-estimateDisp#%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%89)の表示は`edgeR::estimateDisp.default`を実行して得た。
 
+#### 背景
+common dispesionとtrended dispersionの違い　（[Aaron Lun](https://scholar.google.com.au/citations?user=usux2yUAAAAJ&hl=en)によるコメント）: https://support.bioconductor.org/p/110273/#110277
+
+
+
+
 #### 引数
 ```
 function (y, design = NULL, group = NULL, lib.size = NULL, offset = NULL, 
