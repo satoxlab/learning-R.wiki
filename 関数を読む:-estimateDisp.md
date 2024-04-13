@@ -1,6 +1,77 @@
 
+ソースコードの表示は`edgeR::estimateDisp.default`を実行して得た。
+
+#### 引数
 ```
-> estimateDisp.default
+function (y, design = NULL, group = NULL, lib.size = NULL, offset = NULL, 
+    prior.df = NULL, trend.method = "locfit", tagwise = TRUE, 
+    span = NULL, min.row.sum = 5, grid.length = 21, grid.range = c(-10, 
+        10), robust = FALSE, winsor.tail.p = c(0.05, 0.1), tol = 1e-06, 
+    weights = NULL, ...) 
+```
+
+Arguments:
+* y: matrix of counts, or a ‘DGEList’ object, or a ‘SummarizedExperiment’ object.
+* design: numeric design matrix. Defaults to ‘model.matrix(~group)’ if ‘group’ is specified and otherwise to a single column of ones.
+
+prior.df: prior degrees of freedom. It is used in calculating
+          ‘prior.n’.
+
+trend.method: method for estimating dispersion trend. Possible values
+          are ‘"locfit"’ (default), ‘"none"’, ‘"movingave"’,
+          ‘"loess"’ and ‘"locfit.mixed"’, which uses a polynomial
+          of degree 1 for lowly expressed genes.
+
+ tagwise: logical, should the tagwise dispersions be estimated?
+
+    span: width of the smoothing window, as a proportion of the data
+          set.
+
+min.row.sum: numeric scalar giving a value for the filtering out of low
+          abundance tags. Only tags with total sum of counts above this
+          value are used. Low abundance tags can adversely affect the
+          dispersion estimation, so this argument allows the user to
+          select an appropriate filter threshold for the tag abundance.
+
+grid.length: the number of points on which the interpolation is applied
+          for each tag.
+
+grid.range: the range of the grid points around the trend on a log2
+          scale.
+
+  robust: logical, should the estimation of ‘prior.df’ be robustified
+          against hypervariable genes?
+
+winsor.tail.p: numeric vector of length 1 or 2, giving left and right
+          tail proportions of the deviances to Winsorize when
+          estimating ‘prior.df’.
+
+     tol: the desired accuracy, passed to ‘optimize’
+
+   group: vector or factor giving the experimental group/condition for
+          each library. Defaults to a vector of ones with length equal
+          to the number of libraries.
+
+lib.size: numeric vector giving the total count (sequence depth) for
+          each library.
+
+  offset: offset matrix for the log-linear model, as for ‘glmFit’.
+          Defaults to the log-effective library sizes.
+
+ weights: optional numeric matrix giving observation weights
+
+     ...: other arguments that are not currently used.
+
+
+
+
+
+
+
+
+### ソースコード
+
+```
 function (y, design = NULL, group = NULL, lib.size = NULL, offset = NULL, 
     prior.df = NULL, trend.method = "locfit", tagwise = TRUE, 
     span = NULL, min.row.sum = 5, grid.length = 21, grid.range = c(-10, 
