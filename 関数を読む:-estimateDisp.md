@@ -9,6 +9,41 @@ function (y, design = NULL, group = NULL, lib.size = NULL, offset = NULL,
         10), robust = FALSE, winsor.tail.p = c(0.05, 0.1), tol = 1e-06, 
     weights = NULL, ...) 
 ```
+#### ブロック１
+```
+    y <- as.matrix(y)
+    ntags <- nrow(y)
+    if (ntags == 0) 
+        return(list(span = span, prior.df = prior.df, prior.n = prior.n))
+    nlibs <- ncol(y)
+    trend.method <- match.arg(trend.method, c("none", "loess", 
+        "locfit", "movingave", "locfit.mixed"))
+    if (is.null(group)) 
+        group <- rep(1, nlibs)
+    if (length(group) != nlibs) 
+        stop("Incorrect length of group.")
+    group <- dropEmptyLevels(group)
+    if (is.null(lib.size)) 
+        lib.size <- colSums(y)
+    if (length(lib.size) != nlibs) 
+        stop("Incorrect length of lib.size.")
+    offset <- .compressOffsets(y, lib.size = lib.size, offset = offset)
+    weights <- .compressWeights(y, weights)
+    sel <- rowSums(y) >= min.row.sum
+    sely <- .subsetMatrixWithoutCopying(y, i = sel)
+    seloffset <- .subsetMatrixWithoutCopying(offset, i = sel)
+    selweights <- .subsetMatrixWithoutCopying(weights, i = sel)
+    spline.pts <- seq(from = grid.range[1], to = grid.range[2], 
+        length.out = grid.length)
+    spline.disp <- 0.1 * 2^spline.pts
+    grid.vals <- spline.disp/(1 + spline.disp)
+    l0 <- matrix(0, sum(sel), grid.length)
+```
+
+
+
+
+
 
 Arguments:
 * y: matrix of counts, or a ‘DGEList’ object, or a ‘SummarizedExperiment’ object.
