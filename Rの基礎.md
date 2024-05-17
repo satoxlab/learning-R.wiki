@@ -60,7 +60,7 @@ We have invested a lot of time and effort in creating R, please cite it when usi
 
 # Rの使い方とコーディングの基礎
 下記の内容はGoogle ColaboratoryでRを使いながら試すことができます。下記のGoogle Colabリンク先のファイルを自身のGoogle driveにコピーして使用してください。
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1gTbeXpdX7k7IZ5Pw72rcsCNmU_qLnCzc?authuser=1#scrollTo=rxCiECheOA50)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1gTbeXpdX7k7IZ5Pw72rcsCNmU_qLnCzc?authuser=1)
 
 
 ## 1. Rの基本
