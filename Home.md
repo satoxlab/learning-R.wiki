@@ -3,9 +3,7 @@
 
 
 * [RをGoogle Colaboratoryで使用する](https://github.com/satoxlab/learning-R/wiki/R%E3%82%92Google-Colaboratory%E3%81%A7%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B)
-* [Rの基礎](https://github.com/satoxlab/learning-R/wiki/R%E3%81%AE%E5%9F%BA%E7%A4%8E)
-
-　　- [Rを使用する上でのtips](https://github.com/satoxlab/learning-R/wiki/R%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E4%B8%8A%E3%81%A7%E3%81%AEtip)
+* [Rの基礎](https://github.com/satoxlab/learning-R/wiki/R%E3%81%AE%E5%9F%BA%E7%A4%8E)　- [Rを使用する上でのtips](https://github.com/satoxlab/learning-R/wiki/R%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E4%B8%8A%E3%81%A7%E3%81%AEtip)
 * [Rでの描画](https://github.com/satoxlab/learning-R/wiki/R%E3%81%A7%E3%81%AE%E6%8F%8F%E7%94%BB)
 * [Rでの画像処理](https://github.com/satoxlab/learning-R/wiki/R%E3%81%A7%E3%81%AE%E7%94%BB%E5%83%8F%E5%87%A6%E7%90%86)
 　　- [膨張・収縮など](https://github.com/satoxlab/learning-R/wiki/Dilation-Erosion-Opening-Closing-%E2%80%90-%E6%95%B0%E7%90%86%E5%BD%A2%E6%85%8B%E5%AD%A6%E3%82%88%E3%82%8A)
