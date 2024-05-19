@@ -16,9 +16,21 @@ controlとstrain1, controlとstrain2では測定値の平均に違いがあり�
 
 これらのサンプルの間には統計的に有意な違いはなさそうです（p=0.2456, 0.1011)。
 もう少し測定値の傾向について掘り下げてみましょう。以下はreplicateを配置し、グラフを描画し直しました。
+各replicate内に遺伝子型で同様な発現量の差の傾向がありそうですが、replicate間でそれらの傾向（３遺伝子型の測定値）が上下していることも傾向として読み取れます。
+では、このような場合にt検定（genotype一要因での平均値の差の検定）から、遺伝子型とreplicateの両方を考慮したデータ解析はできないでしょうか。
+このような場合に__線形モデル__を用いたデータの構造の説明を試みます。
 
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 004](https://github.com/satoxlab/learning-R/assets/66337673/46a1b1df-1ef5-454e-a635-9153213a37d7)
 ![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 005](https://github.com/satoxlab/learning-R/assets/66337673/a8dde295-215d-4c31-95f6-9cc41f93feff)
+
+各遺伝子型によって影響をうける発現量の「真の値」（母平均）を $bar{x}$ とすると、replicate1の測定値 $x_1$ は
+$$
+x_1 = bar{x} + (x_1 - bar{x})
+$$
+と表すことができます。
+
+
+
+
 ![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 006](https://github.com/satoxlab/learning-R/assets/66337673/9d1260bd-730d-4818-b839-6bf20c8c49e5)
 ![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 007](https://github.com/satoxlab/learning-R/assets/66337673/5d10e203-5d7f-463c-98af-c728d06c3c78)
 ![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 008](https://github.com/satoxlab/learning-R/assets/66337673/43a5e225-b5a8-4a97-a1d0-b9b0bcc1d9a0)
