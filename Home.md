@@ -1,4 +1,4 @@
-# 生命科学系R教材集
+# 生命科学系R教材補完資料集
 <div align="right">北海道大学大学院農学研究院・佐藤　昌直</div><div align="right">2023-02-11</div>
 
 
@@ -16,5 +16,6 @@
 * [RNA-seqデータ解析: 生物学におけるカウントデータの例](https://github.com/satoxlab/learning-R/wiki/RNA%E2%80%90seq%E3%83%87%E3%83%BC%E3%82%BF%E7%99%BA%E7%8F%BE%E5%A4%89%E5%8B%95%E8%A7%A3%E6%9E%90)
 * 多変量解析
 
-
+### Appendixes
+* [データベース集](https://github.com/satoxlab/learning-R/wiki/%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%E7%B3%BB%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9)
 
