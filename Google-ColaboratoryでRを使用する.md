@@ -1,6 +1,6 @@
 ## はじめに
 個々人でコンピューターのOS・バージョン・仕様が異なることを考慮し、この教材では[Google Colaboratory](https://colab.research.google.com/)でのRの演習とします。
-Google ColaboratoryでRを使用するためには複数の方法がありますが、簡単にRを使い始める方法はプログラミング言語を指定しつつ、新しいノートブックを作ることです。以下のリンクがそれに該当します：
+Google ColaboratoryでRを使用するためには複数の方法がありますが、簡単にRを使い始める方法はGoogle Colaboratoryの「ランタイム」でプログラミング言語を指定しつつ、新しいノートブックを作ることです。以下のリンクがそれに該当します：
 [https://colab.research.google.com/notebook#create=true&language=r](https://colab.research.google.com/notebook#create=true&language=r)
 
 ただし、この方法だとGoogle Driveとの連携ができなくなります。
