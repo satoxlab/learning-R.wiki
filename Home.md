@@ -13,7 +13,7 @@
 * 統計学入門
 * 線形モデル
   - [計画行列](https://github.com/satoxlab/learning-R/wiki/%E8%A8%88%E7%94%BB%E8%A1%8C%E5%88%97-%E3%83%BBR%E3%81%A7%E3%81%AE%E5%AE%9F%E8%A3%85)
-* RNA-seqデータ解析: 生物学におけるカウントデータの例
+* [RNA-seqデータ解析: 生物学におけるカウントデータの例](https://github.com/satoxlab/learning-R/wiki/RNA%E2%80%90seq%E3%83%87%E3%83%BC%E3%82%BF%E7%99%BA%E7%8F%BE%E5%A4%89%E5%8B%95%E8%A7%A3%E6%9E%90)
 * 多変量解析
 
 
