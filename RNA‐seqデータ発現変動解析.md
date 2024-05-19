@@ -29,7 +29,7 @@ edgeRでは、TMM（Trimmed Mean of M-values）法を使用してデータを正
 
 
 
-##TMM (Trimmed Mean of M-values) 法
+## TMM (Trimmed Mean of M-values) 法
 
 TMM（Trimmed Mean of M-values）法は、RNA-seqデータの正規化に用いられる手法の一つで、サンプル間のライブラリサイズの違いを補正するために設計されています。この方法は、特に複数のサンプル間での比較において、データのバイアスを除去するのに効果的です。
 
