@@ -1,10 +1,43 @@
-デザイン行列の作成は、RNA-seqデータ解析において非常に重要なステップです。これは、実験の構造や条件を数学的に表現し、モデルに反映させるための基礎となります。デザイン行列（設計行列とも呼ばれる）は、各サンプルの実験条件や処理群を説明するために用いられます。以下にデザイン行列の作成について詳しく説明します。
+計画行列は、実験の構造や条件を数学的に表現し、モデルに反映させるための下地となります。計画行列（デザイン行列、設計行列とも呼ばれる）は、生物学における解析では各サンプルの実験条件や処理群などを説明するために用いることができます。以下にデザイン行列の作成について詳しく説明します。
 
-### デザイン行列とは
+### 計画行列とは
 
-デザイン行列は、行がサンプル、列が条件を表す行列で、実験の構造を数値的に表現します。この行列は、線形モデルや一般化線形モデル（GLM）の設定において不可欠です。
+デザイン行列は、行がサンプル、列が条件を表す行列で、0と1で表現されます。各サンプルにおいて、その条件を有するか（その係数をモデルで推定するか）を1、有しない場合には0と指定し、実験の構造を表現します。この行列は、線形モデルや一般化線形モデルのモデルフィッティングに不可欠です。
 
-### デザイン行列の構成
+
+
+
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 002](https://github.com/satoxlab/learning-R/assets/66337673/ab1e3cb0-cf62-4ad2-b75b-e5c4ef603025)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 003](https://github.com/satoxlab/learning-R/assets/66337673/5518eaa0-8f4a-4e2f-bca4-c0d7f52b8550)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 004](https://github.com/satoxlab/learning-R/assets/66337673/46a1b1df-1ef5-454e-a635-9153213a37d7)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 005](https://github.com/satoxlab/learning-R/assets/66337673/a8dde295-215d-4c31-95f6-9cc41f93feff)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 006](https://github.com/satoxlab/learning-R/assets/66337673/9d1260bd-730d-4818-b839-6bf20c8c49e5)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 007](https://github.com/satoxlab/learning-R/assets/66337673/5d10e203-5d7f-463c-98af-c728d06c3c78)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 008](https://github.com/satoxlab/learning-R/assets/66337673/43a5e225-b5a8-4a97-a1d0-b9b0bcc1d9a0)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 009](https://github.com/satoxlab/learning-R/assets/66337673/77969a85-d5d7-4441-a1f1-3fe80c31bfd6)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 010](https://github.com/satoxlab/learning-R/assets/66337673/8818dc7e-35c9-4a95-8a18-7fc7ba7c0357)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 011](https://github.com/satoxlab/learning-R/assets/66337673/5cd87725-050d-4439-845b-ed20cd07ac20)
+
+
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 012](https://github.com/satoxlab/learning-R/assets/66337673/5bb91684-eb3d-4107-96cf-8c249fe67920)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 013](https://github.com/satoxlab/learning-R/assets/66337673/e96787d9-6a40-444a-8c8f-ca8e1dfbc79c)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 014](https://github.com/satoxlab/learning-R/assets/66337673/f15645c1-9072-401a-89bb-973faaaf6c86)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 015](https://github.com/satoxlab/learning-R/assets/66337673/021983d5-71b3-4eea-9935-e5c613ca2185)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 016](https://github.com/satoxlab/learning-R/assets/66337673/0f84ba55-4f62-4112-b1a5-3e868d3d3b8f)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 017](https://github.com/satoxlab/learning-R/assets/66337673/d32ce94b-cba2-467f-8278-460b1cad7419)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 018](https://github.com/satoxlab/learning-R/assets/66337673/68fad3ec-0041-448c-9ed9-0d0510f2fc00)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 019](https://github.com/satoxlab/learning-R/assets/66337673/e0531942-9174-4fa1-8c2e-fe18a5e17150)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 020](https://github.com/satoxlab/learning-R/assets/66337673/366687a6-601d-4166-9fe2-3cada3300a9e)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 021](https://github.com/satoxlab/learning-R/assets/66337673/fbc3e22b-ae3e-43ba-ac8f-7f0c09dc95fb)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 022](https://github.com/satoxlab/learning-R/assets/66337673/0f240e95-7da9-47f9-abf1-9b23ae93e1c8)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 023](https://github.com/satoxlab/learning-R/assets/66337673/d9390560-b170-4ef1-8c66-6ce10d3a94d7)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 024](https://github.com/satoxlab/learning-R/assets/66337673/ec775c24-44b8-48a0-86a6-6eac5c9a1280)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 025](https://github.com/satoxlab/learning-R/assets/66337673/2f27f5ee-c1ba-4118-9a93-5b92798048bb)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 026](https://github.com/satoxlab/learning-R/assets/66337673/8a688003-9eae-4e05-b44c-ec90b9c9f64a)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 027](https://github.com/satoxlab/learning-R/assets/66337673/83c84455-b62f-4035-8c62-5bf72950d8d5)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 028](https://github.com/satoxlab/learning-R/assets/66337673/8a8f2172-90d6-4236-8e37-b6ba9fcf0bf3)
+
+### 計画行列の構成
 
 デザイン行列の各列は、実験の異なる条件や要因を表現します。例えば、処理群（コントロール、トリートメント）、時間点、バッチ効果などです。具体的には、以下のようなステップでデザイン行列を作成します。
 
@@ -16,13 +49,11 @@
 - 各処理群に対して2つのバッチ
 
 ```
-r
-コードをコピーする
 group <- factor(c("Control", "Control", "Treatment", "Treatment"))
 batch <- factor(c("Batch1", "Batch2", "Batch1", "Batch2"))
 ```
 
-#### 2. デザイン行列の作成
+#### 2. 計画行列の作成
 
 `model.matrix`関数を使用して、デザイン行列を作成します。以下の例では、処理群とバッチ効果を考慮したデザイン行列を作成します。
 
@@ -69,35 +100,3 @@ design <- model.matrix(~ group * time)
 - 時間の効果
 - 処理群、時間の交互作用効果
 を推定するのに使われます。
-
-
-
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 002](https://github.com/satoxlab/learning-R/assets/66337673/ab1e3cb0-cf62-4ad2-b75b-e5c4ef603025)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 003](https://github.com/satoxlab/learning-R/assets/66337673/5518eaa0-8f4a-4e2f-bca4-c0d7f52b8550)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 004](https://github.com/satoxlab/learning-R/assets/66337673/46a1b1df-1ef5-454e-a635-9153213a37d7)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 005](https://github.com/satoxlab/learning-R/assets/66337673/a8dde295-215d-4c31-95f6-9cc41f93feff)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 006](https://github.com/satoxlab/learning-R/assets/66337673/9d1260bd-730d-4818-b839-6bf20c8c49e5)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 007](https://github.com/satoxlab/learning-R/assets/66337673/5d10e203-5d7f-463c-98af-c728d06c3c78)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 008](https://github.com/satoxlab/learning-R/assets/66337673/43a5e225-b5a8-4a97-a1d0-b9b0bcc1d9a0)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 009](https://github.com/satoxlab/learning-R/assets/66337673/77969a85-d5d7-4441-a1f1-3fe80c31bfd6)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 010](https://github.com/satoxlab/learning-R/assets/66337673/8818dc7e-35c9-4a95-8a18-7fc7ba7c0357)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 011](https://github.com/satoxlab/learning-R/assets/66337673/5cd87725-050d-4439-845b-ed20cd07ac20)
-
-
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 012](https://github.com/satoxlab/learning-R/assets/66337673/5bb91684-eb3d-4107-96cf-8c249fe67920)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 013](https://github.com/satoxlab/learning-R/assets/66337673/e96787d9-6a40-444a-8c8f-ca8e1dfbc79c)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 014](https://github.com/satoxlab/learning-R/assets/66337673/f15645c1-9072-401a-89bb-973faaaf6c86)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 015](https://github.com/satoxlab/learning-R/assets/66337673/021983d5-71b3-4eea-9935-e5c613ca2185)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 016](https://github.com/satoxlab/learning-R/assets/66337673/0f84ba55-4f62-4112-b1a5-3e868d3d3b8f)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 017](https://github.com/satoxlab/learning-R/assets/66337673/d32ce94b-cba2-467f-8278-460b1cad7419)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 018](https://github.com/satoxlab/learning-R/assets/66337673/68fad3ec-0041-448c-9ed9-0d0510f2fc00)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 019](https://github.com/satoxlab/learning-R/assets/66337673/e0531942-9174-4fa1-8c2e-fe18a5e17150)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 020](https://github.com/satoxlab/learning-R/assets/66337673/366687a6-601d-4166-9fe2-3cada3300a9e)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 021](https://github.com/satoxlab/learning-R/assets/66337673/fbc3e22b-ae3e-43ba-ac8f-7f0c09dc95fb)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 022](https://github.com/satoxlab/learning-R/assets/66337673/0f240e95-7da9-47f9-abf1-9b23ae93e1c8)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 023](https://github.com/satoxlab/learning-R/assets/66337673/d9390560-b170-4ef1-8c66-6ce10d3a94d7)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 024](https://github.com/satoxlab/learning-R/assets/66337673/ec775c24-44b8-48a0-86a6-6eac5c9a1280)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 025](https://github.com/satoxlab/learning-R/assets/66337673/2f27f5ee-c1ba-4118-9a93-5b92798048bb)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 026](https://github.com/satoxlab/learning-R/assets/66337673/8a688003-9eae-4e05-b44c-ec90b9c9f64a)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 027](https://github.com/satoxlab/learning-R/assets/66337673/83c84455-b62f-4035-8c62-5bf72950d8d5)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 028](https://github.com/satoxlab/learning-R/assets/66337673/8a8f2172-90d6-4236-8e37-b6ba9fcf0bf3)
