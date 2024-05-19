@@ -1,3 +1,9 @@
+
+
+
+[ ] sangerseqr: parser
+[ ] imager
+[ ] fix 計画行列
 ![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 006](https://github.com/satoxlab/learning-R/assets/66337673/9d1260bd-730d-4818-b839-6bf20c8c49e5)
 ![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 007](https://github.com/satoxlab/learning-R/assets/66337673/5d10e203-5d7f-463c-98af-c728d06c3c78)
 ![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 008](https://github.com/satoxlab/learning-R/assets/66337673/43a5e225-b5a8-4a97-a1d0-b9b0bcc1d9a0)
