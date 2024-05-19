@@ -3,12 +3,20 @@
 ### 計画行列とは
 
 デザイン行列は、行がサンプル、列が条件を表す行列で、0と1で表現されます。各サンプルにおいて、その条件を有するか（その係数をモデルで推定するか）を1、有しない場合には0と指定し、実験の構造を表現します。この行列は、線形モデルや一般化線形モデルのモデルフィッティングに不可欠です。
+---
 
-
-
+では、遺伝子発現解析での線形モデルを用いた解析を例に、計画行列について解説します：
+以下はあるqPCRデータをグラフにしたものです。この実験では3つの遺伝子型のサンプル（Control, strain1, strain2) を３回の反復実験(replicate 1, 2, 3)で測定データを取得しています。
 
 ![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 002](https://github.com/satoxlab/learning-R/assets/66337673/ab1e3cb0-cf62-4ad2-b75b-e5c4ef603025)
+
+controlとstrain1, controlとstrain2では測定値の平均に違いがありそうですが、t検定で検定してみると
+
 ![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 003](https://github.com/satoxlab/learning-R/assets/66337673/5518eaa0-8f4a-4e2f-bca4-c0d7f52b8550)
+
+これらのサンプルの間には統計的に有意な違いはなさそうです（p=0.2456, 0.1011)。
+もう少し測定値の傾向について掘り下げてみましょう。以下はreplicateを配置し、グラフを描画し直しました。
+
 ![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 004](https://github.com/satoxlab/learning-R/assets/66337673/46a1b1df-1ef5-454e-a635-9153213a37d7)
 ![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 005](https://github.com/satoxlab/learning-R/assets/66337673/a8dde295-215d-4c31-95f6-9cc41f93feff)
 ![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 006](https://github.com/satoxlab/learning-R/assets/66337673/9d1260bd-730d-4818-b839-6bf20c8c49e5)
