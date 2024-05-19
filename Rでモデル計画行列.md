@@ -1,12 +1,16 @@
 
-![qPCR_datapoints_by_genotype](https://github.com/satoxlab/learning-R/assets/66337673/2c76a620-636b-4652-9cae-66bc36529a69)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 002](https://github.com/satoxlab/learning-R/assets/66337673/ab1e3cb0-cf62-4ad2-b75b-e5c4ef603025)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 003](https://github.com/satoxlab/learning-R/assets/66337673/5518eaa0-8f4a-4e2f-bca4-c0d7f52b8550)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 004](https://github.com/satoxlab/learning-R/assets/66337673/46a1b1df-1ef5-454e-a635-9153213a37d7)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 005](https://github.com/satoxlab/learning-R/assets/66337673/a8dde295-215d-4c31-95f6-9cc41f93feff)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 006](https://github.com/satoxlab/learning-R/assets/66337673/9d1260bd-730d-4818-b839-6bf20c8c49e5)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 007](https://github.com/satoxlab/learning-R/assets/66337673/5d10e203-5d7f-463c-98af-c728d06c3c78)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 008](https://github.com/satoxlab/learning-R/assets/66337673/43a5e225-b5a8-4a97-a1d0-b9b0bcc1d9a0)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 009](https://github.com/satoxlab/learning-R/assets/66337673/77969a85-d5d7-4441-a1f1-3fe80c31bfd6)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 010](https://github.com/satoxlab/learning-R/assets/66337673/8818dc7e-35c9-4a95-8a18-7fc7ba7c0357)
+![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 011](https://github.com/satoxlab/learning-R/assets/66337673/5cd87725-050d-4439-845b-ed20cd07ac20)
 
 
-![qPCR_datapoints_by_rep](https://github.com/satoxlab/learning-R/assets/66337673/c83940fa-3c7f-4a61-8d3c-50e61c2335b2)
-![qPCR_datapoints_by_genotype_with_deviation](https://github.com/satoxlab/learning-R/assets/66337673/d9f01d9a-ff41-4445-a583-62a38239a152)
-![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 009](https://github.com/satoxlab/learning-R/assets/66337673/1a454775-020c-4e5c-83e1-8fc29a663f2d)
-
-![qPCR_datapoints_by_rep_with_deviation](https://github.com/satoxlab/learning-R/assets/66337673/f074c3fd-5598-49e3-b771-d48029ef5b2a)
 ![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 012](https://github.com/satoxlab/learning-R/assets/66337673/5bb91684-eb3d-4107-96cf-8c249fe67920)
 ![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 013](https://github.com/satoxlab/learning-R/assets/66337673/e96787d9-6a40-444a-8c8f-ca8e1dfbc79c)
 ![NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix 014](https://github.com/satoxlab/learning-R/assets/66337673/f15645c1-9072-401a-89bb-973faaaf6c86)
