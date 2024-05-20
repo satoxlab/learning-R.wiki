@@ -78,8 +78,10 @@ hist(pixel_values$value, main = "Pixel Value Distribution", xlab = "Pixel Value"
 
 ```
 # 複数の画像を並べて表示
+dim(img)
+
 par(mfrow = c(1, 2))
-plot(img, main = "Original Image")
+plot(img, xlim=c(0, dim(img)[1]), ylim=c(0, dim(img)[2]), main = "Original Image")
 hist(pixel_values$value, main = "Pixel Value Distribution", xlab = "Pixel Value", ylab = "Frequency")
 
 # PDFに保存
